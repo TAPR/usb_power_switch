@@ -1,0 +1,27 @@
+# Fabrication output
+/production/
+
+# Raw docs files
+/docs
+
+# KiCad backups and local history
+*-backups/
+.history/
+
+# KiCad per-user, cache and temporary files
+*.kicad_prl
+fp-info-cache
+*-cache.lib
+_autosave-*
+*.lck
+*.bak
+*-bak
+*~
+
+# Production toolkit config
+fabrication-toolkit-options.json
+
+# Python and vim
+__pycache__/
+*.pyc
+*.swp

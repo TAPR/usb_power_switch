@@ -1,20 +1,18 @@
 # TAPR USB Power Switch
 
-The USB Power Switch (USBPS) is a circuit board that allows an external
-control signal to interrupt power to the load on a USB 3 connection.  Its
-purpose is to allow resetting the USB device without pulling the cable or
-power cycling the host computer.  A common application is to reset an
-RX888 SDR without phyically removing the USB cable or cycling the host
-computer power.
+The USB Power Switch (USBPS) is a circuit board available from TAPR
+(https://tapr.org/store) that allows an external control signal to
+interrupt power to the load on a USB 3 connection.  Its purpose is to
+allow resetting the USB device without pulling the cable or power cycling
+the host computer.  A common application is to reset an RX888 SDR without
+physically removing the USB cable or cycling the host computer power.
 
 Usage instructions and a description of the circuit are in the USB Power
 Switch User Manual found in this repository..
 
 ## Control software
 
-Two small Linux programs for the TAPR USB Power Switch, a USB power switch
-controlled through a Silicon Labs CP2104 USB-to-serial chip on its USB-C
-control port.
+We've created two small Linux programs to accompany the TPUSB:
 
 | Program | Purpose |
 |---|---|
@@ -28,17 +26,13 @@ Both programs are Python 3 and Linux only.
 
 The switch is controlled by the serial port's **RTS** and **DTR** lines. The
 board's logic output goes active only when the two lines **differ**, and a
-filter on the board ignores mismatches shorter than roughly 190 ms. This is
-what keeps ordinary serial-port activity from cutting power:
+filter on the board ignores mismatches shorter than roughly 200 ms that
+might occur due to ordinary serial-port activity.
 
-* opening or closing the port raises or drops both lines together, so they
-  never mismatch
-* plugging and unplugging the control cable does not trigger a cycle
-* only a deliberate mismatch that lasts long enough does
-
-`usbps_ctl.py` asserts both lines, then drops one of them for the time you
-request, then restores it. Pulses shorter than 0.5 s are refused by default
-because they are too close to the filter threshold.
+`usbps_ctl.py` asserts both lines, then drops one of them (by default,
+DTR) for the time you request, then restores it. Pulses shorter than
+0.5 s are refused by default because they are too close to the filter
+threshold.
 
 ## Requirements
 

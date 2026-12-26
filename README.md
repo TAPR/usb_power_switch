@@ -1,10 +1,14 @@
 # TAPR USB Power Switch
 
 The USB Power Switch (USBPS) is a circuit board that allows an external
-control signal to interrupt the through power on a USB 3 connection.  Its
+control signal to interrupt power to the load on a USB 3 connection.  Its
 purpose is to allow resetting the USB device without pulling the cable or
-power cycling the host computer.  Further details are in the USB Power
-Switch User Manual.
+power cycling the host computer.  A common application is to reset an
+RX888 SDR without phyically removing the USB cable or cycling the host
+computer power.
+
+Usage instructions and a description of the circuit are in the USB Power
+Switch User Manual found in this repository..
 
 ## Control software
 

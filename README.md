@@ -7,7 +7,7 @@ allow resetting the USB device without pulling the cable or power cycling
 the host computer.  A common application is to reset an RX888 SDR without
 physically removing the USB cable or cycling the host computer power.
 
-The USBPS is natively supported by the Hamsci sigmond
+The USBPS is natively supported by the Hamsci SigMonD
 (https://github.com/HamSCI/sigmond) Personal Space Weather Station
 software suite.
 

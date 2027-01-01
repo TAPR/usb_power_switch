@@ -25,3 +25,6 @@ fabrication-toolkit-options.json
 __pycache__/
 *.pyc
 *.swp
+
+# macOS
+.DS_Store

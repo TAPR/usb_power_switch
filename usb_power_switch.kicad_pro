@@ -76,24 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|111484400|82080000|21ad4257-76ec-4cc4-ab3d-28c5dd854840|bb03ba67-da5f-49fa-9a40-94b58d0d82a5",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|82080000|a44b959a-c848-43a0-b216-b99fa8c68688|bb03ba67-da5f-49fa-9a40-94b58d0d82a5",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|88180000|e71afb7b-c854-4719-a3ca-a8b6fb0daead|4524ea18-db08-4f71-bb7d-b5557d0b9944",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|88180000|f2ff9723-59d5-4483-90ed-a2f11d7e634a|4524ea18-db08-4f71-bb7d-b5557d0b9944",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -199,7 +182,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -211,7 +193,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -223,7 +204,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -319,16 +299,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "lib_symbol_issues|1714500|1549400|00000000-0000-0000-0000-00006142efa4|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "power_pin_not_driven|2171700|1117600|3be39d56-923b-446a-9fa9-6bef30b414f0|00000000-0000-0000-0000-000000000000|/8228339d-199a-492a-a976-a92e83f5ac34|/8228339d-199a-492a-a976-a92e83f5ac34|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -515,9 +486,9 @@
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
+      "footprint_filter": "warning",
       "footprint_link_issues": "warning",
-      "four_way_junction": "ignore",
+      "four_way_junction": "warning",
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
@@ -536,15 +507,15 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "ignore",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
-      "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "simulation_model_issue": "warning",
+      "single_global_label": "warning",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -606,8 +577,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "Default",
@@ -913,7 +884,7 @@
         "uuid": "8228339d-199a-492a-a976-a92e83f5ac34"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-23,#PWR60,C1-15,D1-3,FB1-2,J1-7,JP1-3,Q1-2,R1-16,R41-42,U1-5,USB1-2",
+    "used_designators": "#FLG1-4,#PWR1-23,#PWR60,C1-15,D1-3,FB1-2,Q1-2,J1-7,R1-16,R41-42,JP1-3,U1-5,USB1-2",
     "variants": []
   },
   "sheets": [

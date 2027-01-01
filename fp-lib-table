@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "jra_connectors") (type "KiCad") (uri "${KIPRJMOD}/footprints/jra_connectors.pretty") (options "") (descr "USB power switch connectors"))
+	(lib (name "jra_headers_terminals") (type "KiCad") (uri "${KIPRJMOD}/footprints/jra_headers_terminals.pretty") (options "") (descr "USB power switch headers"))
+	(lib (name "USBPS") (type "KiCad") (uri "${KIPRJMOD}/footprints/USBPS.pretty") (options "") (descr "USB Power Switch"))
+)

@@ -76,24 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|111484400|82080000|21ad4257-76ec-4cc4-ab3d-28c5dd854840|bb03ba67-da5f-49fa-9a40-94b58d0d82a5",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|82080000|a44b959a-c848-43a0-b216-b99fa8c68688|bb03ba67-da5f-49fa-9a40-94b58d0d82a5",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|88180000|e71afb7b-c854-4719-a3ca-a8b6fb0daead|4524ea18-db08-4f71-bb7d-b5557d0b9944",
-          ""
-        ],
-        [
-          "hole_clearance|111484400|88180000|f2ff9723-59d5-4483-90ed-a2f11d7e634a|4524ea18-db08-4f71-bb7d-b5557d0b9944",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
